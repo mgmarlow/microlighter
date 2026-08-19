@@ -105,6 +105,10 @@ await highlightAll();</code></pre>
   "version": "1.0.0"
 }</code></pre>
     <pre><code class="language-kotlin">data class Token(val scope: String, val start: Int = 0)</code></pre>
+    <pre><code class="language-lisp">;; Tokenize a tiny slice of source
+(defun tokenize (source)
+  (let ((scope :keyword))
+    (format t "~a: ~a~%" scope source)))</code></pre>
     <pre><code class="language-lua">-- Tokenize a tiny slice of source
 local function tokenize(source)
     return source
